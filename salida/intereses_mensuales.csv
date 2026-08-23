@@ -1,0 +1,9 @@
+cuenta_id,nombre,tipo,edad,saldo_inicial,tasa_mensual,interes,saldo_final,anomalia,observacion
+101,John Doe,ahorro,30,5000.00,0.00500,25.00,5025.00,NO,
+102,Jane Smith,prestamo,25,8000.00,0.01500,120.00,8120.00,NO,
+103,Bob Johnson,prestamo,30,12000.00,0.01500,180.00,12180.00,NO,
+104,Alice Brown,ahorro,45,0.00,0.00500,0.00,0.00,SI,Saldo cero: el interes calculado es cero
+105,Charlie Green,hipoteca,35,7000.00,0.00900,63.00,7063.00,NO,
+106,John Doe,ahorro,30,5000.00,0.00500,25.00,5025.00,SI,Titular repetido con los mismos datos en otra cuenta
+107,Diana Prince,prestamo,40,15000.00,0.01500,225.00,15225.00,NO,
+108,Steve Rogers,ahorro,80,10000.00,0.00600,60.00,10060.00,NO,Bonificacion de tercera edad aplicada (+0.00100)
